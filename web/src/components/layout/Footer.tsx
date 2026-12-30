@@ -101,7 +101,16 @@ export function Footer() {
         <div className="mt-8 border-t border-white/10 pt-6 lg:mt-10">
           <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
             <p className="m-0 text-xs text-white/50">
-              © 2026 Info Politic CR. Proyecto educativo sin fines de lucro.
+              © 2026 Info Politic CR. Proyecto educativo sin fines de lucro, creado por{" "}
+              <a
+                href="https://www.javier25cr.dev/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-xs underline underline-offset-2 transition-colors hover:text-white"
+              >
+                Javier Pérez Arroyo
+              </a>
+              .
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-2">
