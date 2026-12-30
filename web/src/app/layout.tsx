@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   title: defaultTitle,
   description: SEO_CONFIG.descriptions.home,
   keywords: SEO_CONFIG.keywords.primary.concat(SEO_CONFIG.keywords.secondary),
-  authors: [{ name: SEO_CONFIG.organization.name }],
+  authors: [{ name: "Javier Pérez Arroyo", url: "https://www.javier25cr.dev/" }],
   robots: {
     index: true,
     follow: true,
